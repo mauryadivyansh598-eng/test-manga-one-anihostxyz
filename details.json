@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "mangaId": "mng_y2rz3pabpu",
+  "title": "Test Manga One",
+  "slug": "test-manga-one",
+  "alternativeTitles": [],
+  "description": "Test desc",
+  "type": "manga",
+  "status": "ongoing",
+  "publicationYear": 2024,
+  "language": "en",
+  "authors": [
+    "Author A"
+  ],
+  "artists": [
+    "Artist B"
+  ],
+  "categories": [
+    "Action",
+    "Drama"
+  ],
+  "tags": [
+    "test"
+  ],
+  "contentRating": "teen",
+  "readingDirection": "rtl",
+  "images": {
+    "cover": "https://raw.githubusercontent.com/mauryadivyansh598-eng/test-manga-one-anihostxyz/main/details/cover.png",
+    "hero": "https://raw.githubusercontent.com/mauryadivyansh598-eng/test-manga-one-anihostxyz/main/details/hero.png",
+    "backdrop": "https://raw.githubusercontent.com/mauryadivyansh598-eng/test-manga-one-anihostxyz/main/details/backdrop.png"
+  },
+  "totalChapters": 0,
+  "latestChapter": null,
+  "chapters": [],
+  "repository": {
+    "owner": "mauryadivyansh598-eng",
+    "name": "test-manga-one-anihostxyz",
+    "branch": "main"
+  },
+  "createdAt": "2026-12-17T08:03:12.082Z",
+  "updatedAt": "2026-12-17T08:03:12.082Z",
+  "deletedAt": null
+}
